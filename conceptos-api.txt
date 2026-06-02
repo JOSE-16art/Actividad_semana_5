@@ -1,0 +1,5 @@
+La ruta POST /reporte permite recibir información enviada por el usuario mediante una solicitud POST.
+
+Esta ruta toma un mensaje enviado en el cuerpo de la petición y responde con un objeto JSON confirmando que el reporte fue recibido correctamente.
+
+En una aplicación comunitaria podría servir para enviar reportes ciudadanos, alertas de emergencia, daños en vías, problemas de seguridad o solicitudes de ayuda de manera organizada.
